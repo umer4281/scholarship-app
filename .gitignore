@@ -1,4 +1,9 @@
-# Environment files (secrets)
+& 'C:\Program Files\Git\cmd\git.exe' remote add origin https://github.com/<username>/<repo>.git
+& 'C:\Program Files\Git\cmd\git.exe' push -u origin master& 'C:\Program Files\Git\cmd\git.exe' remote add origin https://github.com/<username>/<repo>.git
+& 'C:\Program Files\Git\cmd\git.exe' push -u origin master& 'C:\Program Files\Git\cmd\git.exe' remote add origin https://github.com/<username>/<repo>.git
+& 'C:\Program Files\Git\cmd\git.exe' branch -M main
+& 'C:\Program Files\Git\cmd\git.exe' push -u origin main& 'C:\Program Files\Git\cmd\git.exe' remote add origin https://github.com/<username>/<repo>.git
+& 'C:\Program Files\Git\cmd\git.exe' push -u origin master# Environment files (secrets)
 .env
 .env.local
 .env.*.local

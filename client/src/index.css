@@ -1,0 +1,12 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: system-ui, sans-serif;
+  background: radial-gradient(circle at top, #1b1b23, #09090e 70%);
+  color: #e7f5db;
+}
+
+body {
+  background-color: #09090e;
+}

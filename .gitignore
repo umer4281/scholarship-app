@@ -1,0 +1,29 @@
+# Environment files (secrets)
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+/.pnp
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Misc
+.cache/
